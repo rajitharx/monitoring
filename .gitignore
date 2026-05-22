@@ -1,0 +1,24 @@
+# Environment files with secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Logs
+*.log
+logs/
+
+# Generated certificates
+*.pem
+*.crt
+*.key
